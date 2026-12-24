@@ -1,0 +1,25 @@
+{
+  "person":{"name":"Mira Rao","role":"Software Engineer","skills":["Java","REST","SQL","Python"]},
+  "roles":{
+    "AI Engineer":["Python","REST","RAG","Model evaluation"],
+    "Backend Engineer":["Java","SQL","REST","Redis"],
+    "Data Analyst":["SQL","Python","Data visualization"]
+  },
+  "courses":{
+    "rag":["Search and retrieval with embeddings","RAG",4],
+    "eval":["Testing LLM answers","Model evaluation",3],
+    "redis":["Caching for Java services","Redis",2],
+    "viz":["Dashboards in Python","Data visualization",5],
+    "api":["Designing REST APIs","REST",3],
+    "java":["Java fundamentals","Java",6],
+    "python":["Python for automation","Python",4],
+    "sql":["Querying relational data","SQL",4]
+  },
+  "policies":[
+    ["H01","Annual leave","holiday vacation pto time off days","Full-time employees receive 18 paid annual leave days per calendar year. Request approval from your manager at least five working days in advance."],
+    ["H02","Sick leave","ill illness medical unwell","Employees have 10 sick days each year. Notify your manager before the shift if possible."],
+    ["H03","Remote work","hybrid wfh home office onsite","The Hyderabad team works in the office Tuesday through Thursday. Remote work on Monday and Friday needs manager approval."],
+    ["H04","Learning budget","training allowance reimbursement education certification courses","Employees can claim up to ₹20,000 per financial year for approved training. Obtain written approval before purchase and submit the receipt within 30 days."],
+    ["H05","Travel expenses","trip taxi hotel reimbursement","Submit business travel receipts within 14 days of returning. Finance reviews claims after manager approval."]
+  ]
+}

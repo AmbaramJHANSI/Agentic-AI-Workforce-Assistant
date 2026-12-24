@@ -1,0 +1,1 @@
+{"private":true,"scripts":{"build":"esbuild web/main.jsx --bundle --minify --legal-comments=external --outfile=static/app.js"},"dependencies":{"react":"19.2.4","react-dom":"19.2.4"},"devDependencies":{"esbuild":"0.27.3"}}
